@@ -1,0 +1,28 @@
+
+body {
+  background-color: #2d2c2c;
+}
+.flex {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.button {
+width: 70px;
+height: 50px;
+border-radius: 50%;
+border:3px solid white;
+padding: 20px;;
+margin: 20px;
+}
+.red {
+  background-color: crimson;
+}
+.green {
+  background-color: rgb(16, 205, 6);
+}
+.blue {
+  background-color: royalblue;
+}
