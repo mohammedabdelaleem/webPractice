@@ -38,3 +38,9 @@
 // myObj2.id=12;
 // console.log(myObj2); // Uncaught TypeError: Cannot assign to read only property 'id' of object '#<Object>'
  
+
+
+// var x= 10;
+// console.log(x)
+// var x="ali"
+// console.log(x)
